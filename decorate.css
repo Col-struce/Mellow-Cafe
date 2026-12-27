@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Finlandica+Text:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+AU+VIC+Guides&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&display=swap');
+
+nav {
+    width: 100%;
+    height: 5.5vw;
+    border-bottom: 0.5px solid #8b7058;
+    position: sticky;
+
+    .nav-container {
+        max-width: 90vw;
+        height: 100%;
+        margin: 0 auto;
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+
+            .fa-mug-saucer {
+                font-size: 1.5vw;
+            }
+
+            .brand-name {
+                font-size: 1.5vw;
+                margin-left: 10px;
+                font-weight: 400;
+            }
+        }
+
+        .menu-bar {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: max-content;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            font-family: "Montserrat", sans-serif;
+            
+            .menu-bar-items {
+                margin: 10px 0;
+                padding: 10px;
+                align-items: center;
+                text-decoration: none;
+                color: #b6a78f;
+                font-size: 1vw;
+                position: relative;
+                display: inline-block;
+                transition: transform 0.2s ease;
+            }
+
+            .menu-bar-items::after {
+                content: "";
+                position: absolute;
+                left: 10px;
+                right: 10px;
+                bottom: 4px;
+                height: 1.5px;
+                background-color: #8b7058;
+                transform: scaleX(0);
+                transition: transform 0.2s ease;
+            }
+
+            .menu-bar-items:hover,
+            .menu-bar-items.active {
+                color: #000;
+                transition: 0.3s;  
+            }
+
+            .menu-bar-items:hover::after,
+            .menu-bar-items.active::after {
+                transform: scaleX(1);
+            }
+        }
+
+        .search-bar {
+            display: flex;
+            align-items: center;
+            
+            .search-side {
+                font-size: 1.5vw;
+                margin: 0 10px;
+                cursor: pointer;
+ 
+            }
+
+            .cart-side {
+                font-size: 1.5vw;
+                margin: 0 10px;
+                cursor: pointer;
+            }
+
+            .order-side {
+                .order-btn {
+                    padding: 10px 20px;
+                    border: 2px solid transparent;
+                    color: #fff;
+                    background-color: #000;
+                    border-radius: 10px;
+                    margin: 0 10px;
+                    cursor: pointer;
+                }
+
+                .order-btn:hover {
+                    background-color: #8b7058;
+                    transition: 0.3s;
+                }
+            }
+
+            .search-side-box,
+            .cart-side-box {
+                width: 50px;
+                height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 50px;
+                transition: background-color 0.3s ease;
+            }
+
+            .search-side-box:hover,
+            .cart-side-box:hover {
+                background-color: #ebe5da;
+            }
+        }
+    }
+}
