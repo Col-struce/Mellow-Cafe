@@ -114,6 +114,7 @@ nav {
                 .order-btn:hover {
                     background-color: #8b7058;
                     transition: 0.3s;
+                    transform: scale(1.03);
                 }
             }
 
@@ -130,8 +131,94 @@ nav {
 
             .search-side-box:hover,
             .cart-side-box:hover {
-                background-color: #ebe5da;
+                background-color: #ebe1cd;
             }
+        }
+    }
+}
+
+
+/* Introduce Section */
+.introduce {
+    height: 520px;
+    background-color: #ebe5da;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 0.5px solid #8b7058;
+
+    .introduce-container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 60px;
+    }
+
+    .quotes {
+        p {
+            font-family: "Montserrat", sans-serif;
+            margin: 0 0 20px;
+            color: #8a8988;
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 70px;
+            font-weight: 500;
+        }
+
+        .intro-btn-part {
+            display: flex;
+            gap: 16px;
+
+            .explore-btn {
+                padding: 15px 30px;
+                border: 2px solid transparent;
+                color: #fff;
+                background-color: #181717;
+                border-radius: 10px;
+                margin: 0;
+                cursor: pointer;
+            }
+
+            .explore-btn:hover {
+                background-color: #8b7058;
+                transition: 0.3s;
+                transform: scale(1.03);
+            }
+
+            .our-story-btn {
+                padding: 15px 30px;
+                border: 1px solid #8b7058;
+                color: #000;
+                border-radius: 10px;
+                margin: 0;
+                cursor: pointer;
+            }
+
+            .our-story-btn:hover {
+                background-color: #ebe5da;
+                transition: 0.3s;
+                transform: scale(1.03);
+            }
+        }
+    }
+
+    .pics {
+        width: 600px;
+        height: 400px;
+        background-color: #b9a99b;
+        border-radius: 10px;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: inherit;
         }
     }
 }
