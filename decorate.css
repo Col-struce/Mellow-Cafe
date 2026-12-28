@@ -137,6 +137,52 @@ nav {
     }
 }
 
+@media (max-width: 768px) {
+    nav {
+        height: auto;
+    }
+
+    nav .nav-container {
+        width: 96%;
+        max-width: none;
+        height: auto;
+        justify-content: flex-start;
+        gap: 8px;
+        padding: 12px 0;
+    }
+
+    nav .nav-container .menu-bar {
+        display: none;
+    }
+
+    nav .nav-container .nav-logo .fa-mug-saucer,
+    nav .nav-container .nav-logo .brand-name {
+        font-size: clamp(16px, 4vw, 20px);
+    }
+
+    nav .nav-container .search-bar {
+        gap: 4px;
+    }
+
+    nav .nav-container .search-side,
+    nav .nav-container .cart-side {
+        font-size: 18px;
+        margin: 0;
+    }
+
+    nav .nav-container .search-side-box,
+    nav .nav-container .cart-side-box {
+        width: 40px;
+        height: 40px;
+    }
+
+    nav .nav-container .order-side .order-btn {
+        margin: 0;
+        padding: 8px 12px;
+        white-space: nowrap;
+    }
+}
+
 
 /* Introduce Section */
 .introduce {
@@ -220,5 +266,39 @@ nav {
             object-fit: cover;
             border-radius: inherit;
         }
+    }
+}
+
+@media (max-width: 768px) {
+    .introduce {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .introduce, .introduce-container {
+        width: 90%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .introduce, h1 {
+        font-size: clamp(36px, 8vw, 56px);
+    }
+
+    .quotes {
+        font-size: clamp(10px, 8vw, 20px);
+    }
+
+
+    .introduce, .pics {
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+        aspect-ratio: 3 / 2;
+    }
+
+    .introduce, .pics, img {
+        display: block;
     }
 }
