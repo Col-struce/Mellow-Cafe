@@ -934,3 +934,136 @@ nav {
         width: 100%;
     }
 }
+
+
+/* Notes from Guests Section */
+.notes {
+    height: auto;
+    min-height: 560px;
+    padding: clamp(24px, 10vw, 32px);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    border-bottom: 0.5px solid #8b7058;
+
+    .notes-container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        .notes-title-wrapper {
+            width: 100%;
+            margin-top: 30px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+
+            .notes-title-head {
+                p {
+                    font-family: "Montserrat", sans-serif;
+                    margin: 0 0 10px;
+                    color: #4b4846;
+                    font-size: 14px;
+                }
+
+                h2 {
+                    font-size: clamp(32px, 10vw, 50px);
+                    font-weight: 500;
+                }
+            }
+
+            .notes-title-tail {
+                p {
+                    font-family: "Montserrat", sans-serif;
+                    margin: 0 0 10px;
+                    color: #4b4846;
+                    font-size: 14px;
+                }
+            }
+        }
+
+        .notes-comment-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(min(100%, 250px), 1fr));
+            gap: 20px;
+            margin-top: 30px;
+
+            .note1-box,
+            .note2-box,
+            .note3-box {
+                max-width: 460px;
+                height: auto;
+                min-height: 210px;
+                background-color: #e6dace;
+                display: flex;
+                flex: 1;
+                flex-direction: column;
+                margin: 0;
+                min-width: 0;
+                border-radius: 5px;
+                padding: 24px;
+                gap: 14px;
+            }
+
+            .comment-part {
+                flex: 1;
+                border-bottom: 0.5px solid #8b7058;
+                padding-bottom: 3px;
+
+                p {
+                    font-family: "Montserrat", sans-serif;
+                    margin: 10px 20px;
+                    margin: 0;
+                    line-height: 1.5;
+                    color: #000;
+                    margin-bottom: 30px;
+                    font-size: 17px;
+                }
+            }
+
+            .name-part {
+                .people-name {
+                    font-family: "Montserrat", sans-serif;
+                    margin: 10px 20px;
+                    margin: 0;
+                    margin: 0 0 6px;
+                    color: #000;
+                    margin-bottom: 5px;
+                    font-size: 17px;
+                }
+
+                .people-position {
+                    font-family: "Montserrat", sans-serif;
+                    margin: 10px 20px;
+                    margin: 0;
+                    color: grey;
+                    margin-bottom: 10px;
+                    font-size: 15px;
+                }
+            }
+        }
+
+        .more-notes-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 25px;
+
+            .more-notes {
+                font-family: "Montserrat", sans-serif;
+                text-decoration: none;
+                color: #000;
+                border-bottom: 1px solid #8b7058;
+                padding: 5px;
+            }
+
+            .more-notes:hover {
+                color: #8b7058;
+                transition: 0.3s;
+            }
+        }
+    }
+}
