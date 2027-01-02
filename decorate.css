@@ -815,3 +815,122 @@ nav {
         padding: 12px 16px;
     }
 } 
+
+
+/* Mellow place Section */
+.place {
+    height: auto;
+    min-height: 620px;
+    padding: clamp(32px, 10vw, 60px) 0;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: #ebe5da;
+    border-bottom: 0.5px solid #8b7058;
+
+    .place-container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: clamp(24px, 10vw, 40px);
+
+        .place-title-wrapper {
+            p {
+            font-family: "Montserrat", sans-serif;
+            margin: 0 0 5px;
+            color: #4b4846;
+            font-size: 12px;
+            }
+
+            h2 {
+                font-size: clamp(32px, 10vw, 50px);
+                font-weight: 500;
+                line-height: 1.15;
+                margin-bottom: 12px;
+            }
+
+            .place-quote {
+                font-size: 16px;
+                line-height: 1.6;
+            }
+        }
+
+        .place-pics-wrapper {
+            display: grid;
+            grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+            align-items: stretch;
+            gap: clamp(12px, 2vw, 20px);
+
+            .place-pics-left {
+                min-width: 0;
+
+                .img1-box {
+                    width: 100%;
+                    aspect-ratio: 5 / 3;
+                    background-color: #b9a99b;
+                    border-radius: 10px;
+                    overflow: hidden;
+                }
+            }
+
+            .place-pics-right {
+                min-width: 0;
+                display: grid;
+                grid-template-rows: repeat(2, 200px);
+                gap: clamp(10px, 1.5vw, 16px);
+
+                .img2-box,
+                .img3-box {
+                    height: 200px;
+                    background-color: #b9a99b;
+                    margin: 0;
+                    border-radius: 10px;
+                    overflow: hidden;
+                }
+            }
+
+            img {
+                display: block;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: inherit;
+            }
+        }
+
+    }
+}
+
+@media (max-width: 768px) {
+    .place .place-container {
+        width: 92%;
+    }
+
+    .place .place-pics-wrapper {
+        /* grid-template-columns: 1fr; */
+        flex-direction: column;
+    }
+
+    .place .place-pics-left {
+        .img1-box {
+            aspect-ratio: 4 / 3;
+        }
+    }
+
+    .place .place-pics-right {
+        grid-template-rows: none;
+
+        .img2-box,
+        .img3-box {
+            aspect-ratio: 16 / 9;
+        }
+    }
+
+    .place-pics-left,
+    .place-pics-right {
+        width: 100%;
+    }
+}
